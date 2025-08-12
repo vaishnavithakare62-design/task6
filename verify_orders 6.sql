@@ -1,0 +1,3 @@
+USE salesdb;
+SHOW TABLES;
+SELECT * FROM orders LIMIT 10;
