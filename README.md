@@ -16,11 +16,11 @@ Analyze monthly revenue and order volume.
 - Show Output
 
 # Files Included
-- online_sales_cleaned.csv → Cleaned dataset ready for upload.
+- online_sales_cleaned 6.csv → Cleaned dataset ready for upload.
 
-- upload_to_mysql.py → Python script to upload the CSV into MySQL.
+- upload_to_mysql 6.py → Python script to upload the CSV into MySQL.
 
-- verify_orders.sql → SQL script to verify database and table contents.
+- verify_orders 6.sql → SQL script to verify database and table contents.
 
 - WhatsApp Image 2025-08-12 at 19.07.21_d7da8906.png → Screenshot showing table in MySQL.
 
